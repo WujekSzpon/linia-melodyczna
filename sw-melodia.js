@@ -1,4 +1,4 @@
-const CACHE_NAME = 'linia-melodyczna-v2';
+const CACHE_NAME = 'linia-melodyczna-v2-contact-receipt-v1';
 const APP_SHELL = [
   './',
   './manifest-melodia.webmanifest',
